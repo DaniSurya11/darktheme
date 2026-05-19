@@ -1,0 +1,17 @@
+
+> royal-gold@0.1.0 dev
+> next dev -p 3002
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3002
+- Network:       http://192.168.1.6:3002
+✓ Ready in 453ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          31944
+- Dir:          D:\royal-gold
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 31944 /F to stop it.
+[?25h
